@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Apex International Academy — inspiring excellence, innovation and global leadership."
+    >
+
+    <title>Apex International Academy</title>
+
+    <!-- Modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+<!-- =========================================================
+     THEME CONTROLLER
+
+     The checkbox is hidden visually but remains accessible.
+
+     CSS uses:
+        body:has(#theme-toggle:checked)
+
+     to change all custom properties from light → dark.
+========================================================= -->
+
+<input type="checkbox" id="theme-toggle" class="theme-checkbox">
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+
+<header class="site-header">
+
+    <nav class="navbar">
+
+        <a href="#home" class="brand">
+            <span class="brand-mark">
+                <i class="fa-solid fa-a"></i>
+            </span>
+
+            <span class="brand-text">
+                <strong>APEX</strong>
+                <small>INTERNATIONAL ACADEMY</small>
+            </span>
+        </a>
+
+
+        <div class="nav-links">
+
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#academics" class="nav-link">Academics</a>
+            <a href="#campus" class="nav-link">Campus Life</a>
+            <a href="#admissions" class="nav-link">Admissions</a>
+            <a href="#about" class="nav-link">About</a>
+
+        </div>
+
+
+        <div class="nav-actions">
+
+            <!-- CSS theme switch -->
+            <label for="theme-toggle" class="theme-switch" aria-label="Toggle dark mode">
+                <span class="theme-icon sun">
+                    <i class="fa-solid fa-sun"></i>
+                </span>
+
+                <span class="switch-track">
+                    <span class="switch-thumb"></span>
+                </span>
+
+                <span class="theme-icon moon">
+                    <i class="fa-solid fa-moon"></i>
+                </span>
+            </label>
+
+
+            <a href="#apply-modal" class="apply-button">
+                Apply Now
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+
+            <label for="mobile-menu" class="mobile-menu-button">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- Mobile navigation checkbox -->
+<input type="checkbox" id="mobile-menu" class="mobile-menu-checkbox">
+
+
+<div class="mobile-navigation">
+
+    <a href="#home">Home</a>
+    <a href="#academics">Academics</a>
+    <a href="#campus">Campus Life</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#about">About</a>
+
+    <a href="#apply-modal" class="mobile-apply">
+        Apply Now
+    </a>
+
+</div>
+
+
+<main>
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero section" id="home">
+
+    <div class="hero-background">
+        <div class="gradient-orb orb-one"></div>
+        <div class="gradient-orb orb-two"></div>
+        <div class="grid-pattern"></div>
+    </div>
+
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                SHAPING TOMORROW'S LEADERS
+            </div>
+
+
+            <h1 class="hero-title">
+
+                Where
+                <span class="gradient-text">Excellence</span>
+
+                <br>
+
+                Meets
+                <span class="outline-text">Opportunity.</span>
+
+            </h1>
+
+
+            <p class="hero-description">
+                A globally minded learning community where ambitious
+                students discover their potential, challenge conventions,
+                and prepare to make a meaningful impact on the world.
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a href="#academics" class="btn btn-primary">
+                    Explore Programs
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#virtual-tour" class="btn btn-secondary">
+                    <span class="play-icon">
+                        <i class="fa-solid fa-play"></i>
+                    </span>
+
+                    Virtual Tour
+                </a>
+
+            </div>
+
+
+            <div class="hero-trust">
+
+                <div class="avatar-stack">
+
+                    <span>
+                        <img
+                            src="https://i.pravatar.cc/80?img=12"
+                            alt="Student"
+                        >
+                    </span>
+
+                    <span>
+                        <img
+                            src="https://i.pravatar.cc/80?img=32"
+                            alt="Student"
+                        >
+                    </span>
+
+                    <span>
+                        <img
+                            src="https://i.pravatar.cc/80?img=47"
+                            alt="Student"
+                        >
+                    </span>
+
+                    <span class="avatar-more">
+                        +2K
+                    </span>
+
+                </div>
+
+                <div>
+                    <strong>Join a community of achievers</strong>
+                    <small>Students from 40+ countries</small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HERO VISUAL -->
+
+        <div class="hero-visual">
+
+            <div class="hero-image-wrapper">
+
+                <div class="hero-image-glow"></div>
+
+                <img
+                    class="hero-image"
+                    src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=1400&q=85"
+                    alt="Students studying together"
+                >
+
+                <div class="image-overlay"></div>
+
+
+                <!-- Floating metric 1 -->
+
+                <div class="metric-card metric-one">
+
+                    <div class="metric-icon blue">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div>
+                        <strong>98%</strong>
+                        <span>College Acceptance</span>
+                    </div>
+
+                    <div class="metric-chart">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </div>
+
+
+                <!-- Floating metric 2 -->
+
+                <div class="metric-card metric-two">
+
+                    <div class="metric-icon gold">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <div>
+                        <strong>15:1</strong>
+                        <span>Student Ratio</span>
+                    </div>
+
+                </div>
+
+
+                <!-- Image label -->
+
+                <div class="hero-image-label">
+                    <span class="status-dot"></span>
+                    CAMPUS • 2026
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     STATS BAR
+========================================================= -->
+
+<section class="stats-section">
+
+    <div class="container stats-grid">
+
+        <div class="stat-item">
+            <strong>25+</strong>
+            <span>Years of Excellence</span>
+        </div>
+
+        <div class="stat-item">
+            <strong>2,400+</strong>
+            <span>Students Worldwide</span>
+        </div>
+
+        <div class="stat-item">
+            <strong>40+</strong>
+            <span>Nationalities</span>
+        </div>
+
+        <div class="stat-item">
+            <strong>96%</strong>
+            <span>Scholarship & Aid</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ACADEMICS
+========================================================= -->
+
+<section class="academics section" id="academics">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <div>
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    WORLD-CLASS EDUCATION
+                </div>
+
+                <h2>
+                    Explore your
+                    <span class="gradient-text">potential.</span>
+                </h2>
+            </div>
+
+            <p>
+                Our interdisciplinary programs empower students to think
+                critically, create boldly, and lead with purpose.
+            </p>
+
+        </div>
+
+
+        <div class="academic-grid">
+
+            <!-- Card 1 -->
+
+            <article class="academic-card card-blue">
+
+                <div class="card-top">
+                    <span class="card-number">01</span>
+
+                    <div class="academic-icon">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>STEM & Innovation</h3>
+
+                    <p>
+                        Explore technology, engineering, robotics,
+                        mathematics and scientific discovery.
+                    </p>
+                </div>
+
+                <a href="#" class="card-link">
+                    Discover program
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <!-- Card 2 -->
+
+            <article class="academic-card card-gold">
+
+                <div class="card-top">
+                    <span class="card-number">02</span>
+
+                    <div class="academic-icon">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Arts & Design</h3>
+
+                    <p>
+                        Develop your creative voice through visual arts,
+                        design, music, theatre and media.
+                    </p>
+                </div>
+
+                <a href="#" class="card-link">
+                    Discover program
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <!-- Card 3 -->
+
+            <article class="academic-card card-purple">
+
+                <div class="card-top">
+                    <span class="card-number">03</span>
+
+                    <div class="academic-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Global Studies</h3>
+
+                    <p>
+                        Understand cultures, international relations,
+                        economics and the forces shaping our world.
+                    </p>
+                </div>
+
+                <a href="#" class="card-link">
+                    Discover program
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+
+            <!-- Card 4 -->
+
+            <article class="academic-card card-cyan">
+
+                <div class="card-top">
+                    <span class="card-number">04</span>
+
+                    <div class="academic-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                </div>
+
+                <div class="card-body">
+                    <h3>Business & Leadership</h3>
+
+                    <p>
+                        Build entrepreneurial thinking, communication
+                        skills and responsible leadership.
+                    </p>
+                </div>
+
+                <a href="#" class="card-link">
+                    Discover program
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CAMPUS LIFE
+========================================================= -->
+
+<section class="campus section" id="campus">
+
+    <div class="container">
+
+        <div class="section-header centered">
+
+            <div class="eyebrow centered-eyebrow">
+                <span class="eyebrow-line"></span>
+                LIFE BEYOND THE CLASSROOM
+                <span class="eyebrow-line"></span>
+            </div>
+
+            <h2>
+                A campus designed
+                <span class="gradient-text">to inspire.</span>
+            </h2>
+
+            <p>
+                Learn, connect, compete, create and discover new
+                possibilities in a vibrant international community.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item gallery-large">
+
+                <img
+                    src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1400&q=85"
+                    alt="University campus"
+                >
+
+                <div class="gallery-overlay">
+                    <span>01</span>
+                    <h3>Our Campus</h3>
+                    <p>Designed for discovery</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1000&q=85"
+                    alt="Students collaborating"
+                >
+
+                <div class="gallery-overlay">
+                    <span>02</span>
+                    <h3>Student Community</h3>
+                    <p>Find your people</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=85"
+                    alt="Students graduating"
+                >
+
+                <div class="gallery-overlay">
+                    <span>03</span>
+                    <h3>Celebrate Success</h3>
+                    <p>Moments that matter</p>
+                </div>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=85"
+                    alt="Students working together"
+                >
+
+                <div class="gallery-overlay">
+                    <span>04</span>
+                    <h3>Innovation Lab</h3>
+                    <p>Build what's next</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ADMISSIONS CTA
+========================================================= -->
+
+<section class="admissions section" id="admissions">
+
+    <div class="container">
+
+        <div class="admissions-banner">
+
+            <div class="mesh mesh-one"></div>
+            <div class="mesh mesh-two"></div>
+            <div class="mesh mesh-three"></div>
+
+            <div class="admissions-content">
+
+                <div class="eyebrow light-eyebrow">
+                    <span class="eyebrow-line"></span>
+                    YOUR NEXT CHAPTER STARTS HERE
+                </div>
+
+                <h2>
+                    Ready to make
+                    <span>your mark?</span>
+                </h2>
+
+                <p>
+                    Applications for the 2027 academic year are now open.
+                    Take the first step toward an extraordinary future.
+                </p>
+
+                <div class="admission-actions">
+
+                    <a href="#apply-modal" class="btn btn-white">
+                        Start Application
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#about" class="text-button">
+                        Learn about admissions
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="admissions-decoration">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="decoration-circle">
+                    <i class="fa-solid fa-arrow-up-right"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT
+========================================================= -->
+
+<section class="about section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=85"
+                alt="Teacher working with students"
+            >
+
+            <div class="about-badge">
+                <strong>25</strong>
+                <span>YEARS</span>
+            </div>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                WHY APEX
+            </div>
+
+            <h2>
+                Education that
+                <span class="gradient-text">goes beyond.</span>
+            </h2>
+
+            <p>
+                At Apex International Academy, education isn't simply
+                about what happens inside a classroom. It's about giving
+                young people the confidence, curiosity and character
+                to shape the future.
+            </p>
+
+
+            <div class="about-features">
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>
+                        <strong>Future-focused curriculum</strong>
+                        <small>Learning built for tomorrow.</small>
+                    </span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>
+                        <strong>International community</strong>
+                        <small>Perspectives from around the world.</small>
+                    </span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+
+                    <span>
+                        <strong>Personalized mentorship</strong>
+                        <small>Every student's journey matters.</small>
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="brand">
+                    <span class="brand-mark">
+                        <i class="fa-solid fa-a"></i>
+                    </span>
+
+                    <span class="brand-text">
+                        <strong>APEX</strong>
+                        <small>INTERNATIONAL ACADEMY</small>
+                    </span>
+                </a>
+
+                <p>
+                    Inspiring excellence, curiosity and global leadership
+                    through transformative education.
+                </p>
+
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Academy</h4>
+
+                <a href="#about">About Us</a>
+                <a href="#academics">Programs</a>
+                <a href="#campus">Campus Life</a>
+                <a href="#">Faculty</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Admissions</h4>
+
+                <a href="#admissions">Apply Now</a>
+                <a href="#">Tuition & Fees</a>
+                <a href="#">Scholarships</a>
+                <a href="#">FAQs</a>
+
+            </div>
+
+
+            <div class="footer-column newsletter-column">
+
+                <h4>Stay Connected</h4>
+
+                <p>
+                    Receive academy news, events and important
+                    admissions updates.
+                </p>
+
+                <form class="newsletter-form">
+
+                    <input
+                        type="email"
+                        placeholder="Your email address"
+                        aria-label="Email address"
+                    >
+
+                    <button type="submit">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Apex International Academy.
+                All rights reserved.
+            </span>
+
+            <div>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Accessibility</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     VIRTUAL TOUR MODAL
+
+     Pure CSS modal:
+     1. Button links to #virtual-tour.
+     2. :target makes .modal visible.
+     3. Close button links back to #home.
+     No JavaScript required.
+========================================================= -->
+
+<div id="virtual-tour" class="modal">
+
+    <a href="#home" class="modal-backdrop"></a>
+
+    <div class="modal-container">
+
+        <a href="#home" class="modal-close" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+        </a>
+
+        <div class="modal-header">
+
+            <div>
+                <span class="modal-label">APEX EXPERIENCE</span>
+                <h2>Take a Virtual Tour</h2>
+            </div>
+
+            <span class="modal-counter">01 / 04</span>
+
+        </div>
+
+
+        <div class="tour-video">
+
+            <img
+                src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=85"
+                alt="Apex campus virtual tour"
+            >
+
+            <div class="video-overlay">
+
+                <div class="video-play">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+
+                <span>START CAMPUS TOUR</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="tour-details">
+
+            <div>
+                <strong>Explore Apex</strong>
+                <p>
+                    Discover our classrooms, innovation spaces,
+                    student commons, library and athletics facilities.
+                </p>
+            </div>
+
+            <a href="#apply-modal" class="btn btn-primary">
+                Visit Us
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     APPLICATION MODAL
+
+     Pure CSS :target modal.
+========================================================= -->
+
+<div id="apply-modal" class="modal">
+
+    <a href="#home" class="modal-backdrop"></a>
+
+    <div class="modal-container application-modal">
+
+        <a href="#home" class="modal-close" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+        </a>
+
+
+        <div class="application-header">
+
+            <span class="modal-label">BEGIN YOUR JOURNEY</span>
+
+            <h2>
+                Apply to
+                <span class="gradient-text">Apex.</span>
+            </h2>
+
+            <p>
+                Tell us a little about yourself and our admissions
+                team will be in touch.
+            </p>
+
+        </div>
+
+
+        <form class="application-form">
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label for="first-name">First Name</label>
+
+                    <input
+                        type="text"
+                        id="first-name"
+                        placeholder="Alex"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="last-name">Last Name</label>
+
+                    <input
+                        type="text"
+                        id="last-name"
+                        placeholder="Morgan"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="alex@example.com"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="program">Program of Interest</label>
+
+                <select id="program">
+
+                    <option value="">Select a program</option>
+                    <option>STEM & Innovation</option>
+                    <option>Arts & Design</option>
+                    <option>Global Studies</option>
+                    <option>Business & Leadership</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="message">Tell us about yourself</label>
+
+                <textarea
+                    id="message"
+                    rows="3"
+                    placeholder="A few words about your goals..."
+                ></textarea>
+
+            </div>
+
+
+            <button type="submit" class="btn btn-primary submit-button">
+
+                Submit Application
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
